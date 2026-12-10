@@ -1,0 +1,5 @@
+# Files left out of release tarballs (tools/package.sh uses git archive).
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/.github export-ignore
+/tools export-ignore
