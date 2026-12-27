@@ -1,6 +1,16 @@
 # Mason
 This module is used to implement various types of page blocks. 
 
+## Image lightbox
+Add an **Image lightbox** block to a site page and attach one or more items.
+Select the image in each attachment's options, or leave the selection empty to
+use the item's primary media. **Image type** sets the size of the inline
+thumbnails. Non-image attachments are skipped.
+
+Select a thumbnail to view the image on the same page. Use the × button or
+press Escape to close it. Without JavaScript or browser support for modal
+dialogs, the thumbnail links directly to the image.
+
 ## Configurable Preview
 This is a Bootstrap 4 based card layout to preview resources. This was designed to be used as a catalogue preview that surfaces three pieces of information: A title, a sub-title or very brief description, and an image. The model use case was a book: Title, Author, Cover Art.
 

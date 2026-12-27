@@ -10,7 +10,9 @@ use Mason\View\ImplodePropertyValues;
 
 return [
     'block_layouts' => [
-
+        'invokables' => [
+            'masonLightbox' => Site\BlockLayout\Lightbox::class,
+        ],
         'factories'  => [
             'listOfExhibits' => ListOfExhibitsFactory::class,
             'exhibitContents' => ExhibitContentsFactory::class,
