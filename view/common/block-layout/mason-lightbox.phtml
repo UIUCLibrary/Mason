@@ -1,0 +1,21 @@
+<?php $escape = $this->plugin('escapeHtmlAttr'); ?>
+<div class="mason-lightbox">
+    <?php foreach ($images as $image): ?>
+    <?php
+    $media = $image['media'];
+    $alt = method_exists($media, 'thumbnailAltText') ? $media->thumbnailAltText() : null;
+    $preview = $media->hasThumbnails() ? $media->thumbnailDisplayUrl($thumbnailType) : $image['url'];
+    ?>
+    <figure>
+        <a class="mason-lightbox-open" href="<?php echo $escape($image['url']); ?>">
+            <img loading="lazy" src="<?php echo $escape($preview); ?>" alt="<?php echo $escape($alt ?: $media->displayTitle()); ?>">
+        </a>
+        <?php if ($image['caption']): ?>
+        <figcaption><?php echo $image['caption']; ?></figcaption>
+        <?php endif; ?>
+    </figure>
+    <?php endforeach; ?>
+    <dialog aria-label="<?php echo $escape($this->translate('Image detail')); ?>">
+        <button type="button" autofocus aria-label="<?php echo $escape($this->translate('Close')); ?>">&times;</button>
+    </dialog>
+</div>
